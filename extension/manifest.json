@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "TentaPilot",
+  "version": "0.9.11",
+  "minimum_chrome_version": "106",
+  "description": "Use TentaPilot for Windows to find controls, fill forms and edit text in the Chrome tab you’re using.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAx2/NPMl+muwJZ3RXyov1EbArSxu9gbAQlou1XzjBERIWuKKse2pWNpwvm7wmd/dNfccYhISplcXQG1qH2v+uXtTC2fdaWeOHUGldywYAiEAex35p8sbrMf2lbcODeNRjwL1nCHXhuzgvUvM9bCVvV3w3WGH/V7tdi0NptyP3nAafiP7f9AIvam5BfbKKvjggVbKljFnrp+V8TcfLiOIeipQyPSN8bkC3mPzkeqze+cbHX9d7uYAWMUgMKflAGCKYszhWlwW7vOwt+xo3kaLjYNSXnzMM3jx8m6i7Z/by9YK6dQmXP5KZ6P1YTKV8eQFQziEnZQqnf+MMjpEX1YHZXQIDAQAB",
+  "incognito": "not_allowed",
+  "permissions": [
+    "scripting",
+    "storage",
+    "nativeMessaging",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "TentaPilot",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "octopus16.png",
+      "24": "octopus24.png",
+      "32": "octopus32.png",
+      "48": "octopus48.png",
+      "64": "octopus64.png",
+      "128": "octopus128.png"
+    }
+  },
+  "icons": {
+    "16": "octopus16.png",
+    "24": "octopus24.png",
+    "32": "octopus32.png",
+    "48": "octopus48.png",
+    "64": "octopus64.png",
+    "128": "octopus128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; connect-src 'self';"
+  },
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ]
+}

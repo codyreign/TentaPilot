@@ -1,0 +1,35 @@
+[workspace]
+
+[package]
+name = "tentapilot-shell"
+version = "0.9.0"
+edition = "2024"
+publish = false
+license = "MIT"
+autobins = false
+
+[[bin]]
+name = "TentaPilot"
+path = "src/main.rs"
+
+[[bin]]
+name = "VoiceIO"
+path = "src/speech.rs"
+
+[[bin]]
+name = "ChromeHost"
+path = "src/chrome.rs"
+
+[dependencies]
+windows = {version = "=0.62.2", features = [
+  "Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Security", "Win32_System_Com",
+  "Win32_System_LibraryLoader", "Win32_System_Threading", "Win32_System_ProcessStatus",
+  "Win32_UI_WindowsAndMessaging", "Win32_UI_HiDpi"
+]}
+
+[build-dependencies]
+tauri-winres = "=0.3.7"
+
+[profile.release]
+strip = true
+panic = "abort"

@@ -1,0 +1,39 @@
+name: Report a problem
+description: Something went wrong while setting up or using TentaPilot
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use fictional examples. Omit keys, names, private paths, raw activity logs, audio and personal screenshots.
+        For a security concern, follow SECURITY.md instead.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What were you trying to do?
+      placeholder: For example, I asked for a new document and then changed the title.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened instead?
+      description: Include the smallest reproduction and the result you expected. Mention interruptions or repeated actions.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows version, TentaPilot revision and affected app
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - Setup or build
+        - Audio or connection
+        - Desktop control
+        - Browser control
+        - Memory or activity
+        - Other

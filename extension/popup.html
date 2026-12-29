@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TentaPilot</title>
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="popup.js"></script>
+</head>
+<body>
+  <header><img src="octopus48.png" alt="" width="42" height="42"><h1>TentaPilot</h1><span id="status" role="status">Checking</span></header>
+  <main>
+    <h2 id="state">Checking the Windows link…</h2>
+    <p id="detail" aria-live="polite"></p>
+    <button id="retry" hidden>Retry now</button>
+    <button id="toggle" hidden>Pause Chrome connection</button>
+    <p id="message" role="alert"></p>
+    <details>
+      <summary>How access works</summary>
+      <p>Chrome allows TentaPilot to read and change regular websites when needed. Only the focused tab receives actions. You can limit sites in Chrome’s extension settings.</p>
+      <p>Pause disconnects this extension. Use Stop on the Windows bar to end all voice actions.</p>
+    </details>
+  </main>
+  <footer>The Windows app controls your microphone and action settings.</footer>
+</body>
+</html>

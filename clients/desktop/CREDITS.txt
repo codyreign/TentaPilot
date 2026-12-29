@@ -1,0 +1,48 @@
+TentaPilot for Windows
+Copyright (c) 2026 TentaPilot contributors
+MIT License
+
+Based on Freefall by the Freefall contributors
+Copyright (c) 2026 Freefall contributors
+https://github.com/walidboulanouar/freefall
+Upstream revision 4ddb9ab5ba59b7576f63ae4d8a7423344bd25bee
+
+This independent Windows build uses Freefall's Realtime adapter, protocol,
+Windows capture and input components. It adds a voice bar, grant verification,
+usage estimates, window selection, voice actions and a local draft editor.
+
+The upstream MIT license and copyright notice are included in LICENSE.txt.
+See Usage and settings for the provider and billing policy of this build.
+
+The voice bar uses the unmodified shared Qt Widgets, Qt GUI and Qt Core
+libraries and Qt for Python (PySide6 and Shiboken6) 6.10.3 from The Qt
+Company and contributors under LGPL version 3. Copies of the LGPL and GPL
+accompany this package in notices. These components may be replaced with
+compatible builds and debugged as provided in those licenses.
+https://download.qt.io/archive/qt/6.10/6.10.3/
+https://download.qt.io/official_releases/QtForPython/pyside6/
+The packaged Python dependencies retain their individual notices in the
+dist-info directories under brain/python/Lib/site-packages.
+
+Local speech detection uses Earshot 1.2.2 (https://github.com/pykeio/earshot).
+MIT License
+
+Copyright (c) 2025-2026 pyke.io
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
